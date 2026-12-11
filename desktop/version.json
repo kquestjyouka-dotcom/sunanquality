@@ -1,5 +1,5 @@
 {
-  "version": "2.62.0",
-  "url": "https://github.com/kquestjyouka-dotcom/sunanquality/releases/download/v2.62.0/SunanQuality_2.62.0.zip",
-  "notes": "配布を Google ドライブから GitHub に移しました。使い方は変わりません。\n新しい版は、これまでどおり起動中に裏で準備され、次にアプリを開いたときに入れ替わります。"
+  "version": "2.62.1",
+  "url": "https://github.com/kquestjyouka-dotcom/sunanquality/releases/download/v2.62.1/SunanQuality_2.62.1.zip",
+  "notes": "・MLSS：「次回」の欄に空Noを入れてEnterしたとき、毎回出ていた確認を出さないようにしました（空重量がまだなことは画面上の注意に出ます）。\n・大腸菌：0 などを入れても「入力ミス？」「前回比」の注意を出さないようにしました（大腸菌は日によって大きく変わるため）。"
 }
